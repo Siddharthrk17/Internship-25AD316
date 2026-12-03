@@ -1,0 +1,14 @@
+{
+  "name": "mern-auth-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node start.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "express-rate-limit": "^8.7.5"
+  }
+}
